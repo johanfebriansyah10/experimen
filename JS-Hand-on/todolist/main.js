@@ -36,7 +36,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         li.querySelector("button").addEventListener("click", (e) => {
             e.stopPropagation();
-            tasks.filter((t) => t.id === task.id);
+            task = tasks.filter((t) => t.id !== task.id)
             li.remove();
             saveTodo();
         })
