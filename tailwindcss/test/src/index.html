@@ -1,0 +1,75 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link href="app.css" rel="stylesheet" />
+	</head>
+	<body
+		class="bg-slate-100 min-h-screen p-4 flex justify-center items-center"
+	>
+		<main class="w-full bg-white shadow-xl p-6 rounded-2xl max-w-lg">
+			<!-- header -->
+			<div class="mb-2">
+				<p class="text-sm text-indigo-600 font-semibold mb-2">
+					My Productivity
+				</p>
+				<h1 class="text-slate-800 text-3xl font-bold">Todo List</h1>
+				<p class="mt-2 text-slate-500">
+					Organize your day, one task at a time
+				</p>
+			</div>
+			<!-- form -->
+			<form action="" id="todo-form" class="flex gap-2 mb-6">
+				<input
+					type="text"
+					id="todo-input"
+					placeholder="what we needs to be done?"
+					class="rounded-xl border border-slate-100 flex-1 px-4 py-3 min-w-0 outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500"
+				/>
+				<button
+					type="button"
+					class="bg-indigo-600 px-5 rounded-xl text-white font-semibold hover:bg-indigo-700 transition cursor-pointer"
+				>
+					Add
+				</button>
+			</form>
+
+			<!-- filter -->
+			<div class="flex justify-between items-center mb-5">
+				<div class="flex gap-2">
+					<button
+						class="filter-btn bg-indigo-600 px-3 py-2 rounded-lg text-white text-sm cursor-pointer"
+					>
+						All
+					</button>
+					<button
+						data-filter="active"
+						class="filter-btn px-3 py-2 text-sm rounded-lg text-slate-500 hover:bg-slate-100 cursor-pointer"
+					>
+						Active
+					</button>
+					<button
+						data-filter="completed"
+						class="filter-btn text-sm px-3 py-2 rounded-lg text-slate-500 hover:bg-slate-100 cursor-pointer"
+					>
+						Completed
+					</button>
+				</div>
+			</div>
+
+			<!-- todolist -->
+			<ul class="space-y-2" id="todo-list"></ul>
+
+			<!-- footer -->
+			<div
+				class="border-t border-slate-100 flex justify-between text-sm text-slate-500 mt-6 pt-4"
+			>
+				<span id="task-count">O task left</span>
+				<button class="hover:text-red-500" id="clear-completed">
+					Clear Completed
+				</button>
+			</div>
+		</main>
+	</body>
+</html>
